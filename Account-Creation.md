@@ -1,4 +1,4 @@
-Welcome to the swarm.city-Terminal wiki!
+# [Enter the Terminal](https://swarm.city)
 
 
 # Create a new user
